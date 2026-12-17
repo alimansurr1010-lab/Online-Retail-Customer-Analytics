@@ -75,3 +75,6 @@ The models analyze customer behavior within the observed transaction period; the
 ## Business Applications
 
 The results can support customer retention, targeted marketing, loyalty programs, and customer-segment analysis.
+## Project Video Presentation
+
+[Watch the Full Project Presentation](VIDEO_LINK)
