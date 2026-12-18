@@ -68,3 +68,13 @@ The models analyze customer behavior within the observed historical period. Furt
 ## Conclusion
 
 Regression and classification techniques provide valuable insights into customer spending and high-value customer identification, supporting data-driven business decisions.
+## Project Video Presentation
+
+A detailed video presentation explaining data preprocessing,
+EDA, RFM analysis, Multiple Linear Regression,
+Logistic Regression, and model evaluation.
+
+- Duration: 1 hour and 34 minutes.
+- Language: Arabic.
+
+[Watch the Full Video Presentation on YouTube](https://youtu.be/FTP6UMrxshQ)
